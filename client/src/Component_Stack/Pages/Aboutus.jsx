@@ -46,7 +46,7 @@ export default function AboutUs() {
             </p>
           </div>
 
-          <div className="mt-12 sm:mt-16 lg:mt-20">
+          {/* <div className="mt-12 sm:mt-16 lg:mt-20">
             <h2 className="text-2xl font-bold text-white text-center mb-8 sm:text-3xl sm:mb-12">
               Meet the Developer
             </h2>
@@ -68,7 +68,7 @@ export default function AboutUs() {
                 </p>
               </div>
             </div>
-          </div>
+          </div> */}
         </div>
       </div>
     </div>
